@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <h1 class="title">🎉 Live Concert Night</h1>
+    <p class="subtitle">Register now & feel the vibe</p>
+    <a href="#register" class="btn">Register Now</a>
+  </header>
+
+  <section class="countdown">
+    <h2>Event Starts In</h2>
+    <div id="timer">Loading...</div>
+  </section>
+
+  <section id="register" class="form-section">
+    <h2>Event Registration</h2>
+    <form id="regForm">
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <select required>
+        <option value="">Select Ticket Type</option>
+        <option>VIP</option>
+        <option>General</option>
+        <option>Backstage</option>
+      </select>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="successMsg"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
